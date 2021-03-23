@@ -85,4 +85,3 @@ Now you can use the npm lib in other npm projects by installing it:
     npm install --save <your npm package name>
 
 
-Remark: There was an error in version 3.1: it did not emit an index.ts
