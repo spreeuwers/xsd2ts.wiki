@@ -26,54 +26,54 @@ This xsd:
 
 converts to:
 
-/***********
-generated template classes for ./test/xsd/choice.xsd 3/23/2021, 11:17:52 PM
-***********/
-export class Choice {
-    public choose1: Choose1;
-    public choose2: Choose2;
-    public constructor(props?: Choice) {
-        this["@class"] = ".Choice";
-        (<any>Object).assign(this, <any> props);
+    /***********
+    generated template classes for ./test/xsd/choice.xsd 3/23/2021, 11:17:52 PM
+    ***********/
+    export class Choice {
+        public choose1: Choose1;
+        public choose2: Choose2;
+        public constructor(props?: Choice) {
+           this["@class"] = ".Choice";
+           (<any>Object).assign(this, <any> props);
+        }
     }
-}
 
-export class Choose1 {
-    //choice
-    public item(arg: string) {
-        delete((this as any).param);
-        (this as any).item = arg;
-    }
-    //choice
-    public param(arg: number) {
-        delete((this as any).item);
-        (this as any).param = arg;
-    }
-    public constructor(props?: Choose1) {
-        this["@class"] = ".Choose1";
+    export class Choose1 {
+       //choice
+       public item(arg: string) {
+          delete((this as any).param);
+          (this as any).item = arg;
+       } 
 
-        (<any>Object).assign(this, <any> props);
+       //choice
+       public param(arg: number) {
+          delete((this as any).item);
+          (this as any).param = arg;
+       }
+       
+       public constructor(props?: Choose1) {
+           this["@class"] = ".Choose1";  
+           (<any>Object).assign(this, <any> props);
+       }
     }
-}
 
-export class Choose2 {
-    public item: string;
-    public $a1: Date;
-    public $a2: Date;
-    public $a0: Date;
-    //choice
-    public b(arg: string) {
-        delete((this as any).c);
-        (this as any).b = arg;
-    }
-    //choice
-    public c(arg: string) {
-        delete((this as any).b);
-        (this as any).c = arg;
-    }
-    public constructor(props?: Choose2) {
-        this["@class"] = ".Choose2";
-
-        (<any>Object).assign(this, <any> props);
-    }
-}
+    export class Choose2 {
+        public item: string;
+        public $a1: Date;
+        public $a2: Date;
+        public $a0: Date;
+        //choice
+        public b(arg: string) {
+           delete((this as any).c);
+           (this as any).b = arg;
+        }
+        //choice
+        public c(arg: string) {
+           delete((this as any).b);
+           (this as any).c = arg;
+        }
+        public constructor(props?: Choose2) {
+            this["@class"] = ".Choose2";
+            (<any>Object).assign(this, <any> props);
+        }
+     }
