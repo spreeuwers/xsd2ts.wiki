@@ -11,18 +11,18 @@ This xsd:
       </xs:complexType>
      </xs:element>
      <xs:complexType name="choose2">
-     <xs:sequence>
-      <xs:element name="item"  type="xs:string"/>
-      <xs:choice>
+      <xs:sequence>
+       <xs:element name="item"  type="xs:string"/>
+       <xs:choice>
         <xs:element name="b"  type="xs:string"/>
         <xs:element name="c"  type="xs:string"/>
-      </xs:choice>
-     </xs:sequence>
-     <xs:attribute name="a1" use="required" type="xs:dateTime"/>
-     <xs:attribute name="a2" use="required" type="xs:dateTime"/>
-     <xs:attribute name="a0"  type="xs:dateTime"/>
-    </xs:complexType>
-   </xs:schema>
+       </xs:choice>
+      </xs:sequence>
+      <xs:attribute name="a1" use="required" type="xs:dateTime"/>
+      <xs:attribute name="a2" use="required" type="xs:dateTime"/>
+      <xs:attribute name="a0"  type="xs:dateTime"/>
+     </xs:complexType>
+    </xs:schema>
 
 converts to:
 
